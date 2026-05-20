@@ -27,4 +27,4 @@ At the end of the run, a CSV file (with a name of your choice) will be written w
 
 Input parameters are defined via prompts in the command-line interpreter.
 
-This script imports functions from "xgb_utils.py", which can be found in the ventus-xgboost repository.
+This script imports functions from "xgb_utils.py", which can be found in the skl-xgb-toolset repository.

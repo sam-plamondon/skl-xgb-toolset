@@ -12,4 +12,4 @@ When training, the user has the option to perform k-fold cross-validation of the
 
 Input parameters are defined via prompts in the command-line interpreter.
 
-This script imports functions from "xgb_utils.py", which can be found in the ventus-xgboost repository.
+This script imports functions from "xgb_utils.py", which can be found in the skl-xgb-toolset repository.

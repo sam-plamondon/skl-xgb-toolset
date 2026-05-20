@@ -10,4 +10,4 @@ The input CSV file should contain a header row.
 
 Input parameters are defined via prompts in the command-line interpreter.
 
-This script imports a function from "xgb_utils.py", which can be found in the ventus-xgboost repository.
+This script imports a function from "xgb_utils.py", which can be found in the skl-xgb-toolset repository.
